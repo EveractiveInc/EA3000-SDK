@@ -1,0 +1,8 @@
+Copyright (c) Everactive, Inc. All rights reserved.
+
+This repository contains Everactive proprietary software and precompiled
+libraries. Redistribution of private sources is prohibited.
+
+The public SDK export (open headers, examples, and prebuilt `.a` files) is
+distributed under the terms described in NOTICE and any LICENSE file included
+in that export. Contact Everactive for commercial licensing.

@@ -1,0 +1,28 @@
+{
+  "name": "EA3000 SDK",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "workspaceFolder": "/ws/ea3000-sdk",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/ws/ea3000-sdk,type=bind,consistency=cached",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "marus25.cortex-debug"
+      ]
+    }
+  },
+  "remoteEnv": {
+    "EA3000_TOOLCHAIN_PATH": "/usr/share/gcc-arm-none-eabi-10-2020-q4-major/bin/"
+  },
+  "mounts": [
+    "source=${localEnv:HOME}/.ssh,target=/root/.ssh,type=bind,consistency=cached",
+    "source=/dev/bus/usb,target=/dev/bus/usb,type=bind"
+  ],
+  "runArgs": [
+    "--privileged"
+  ],
+  "postCreateCommand": "git config --global --add safe.directory '*' && pip3 install --break-system-packages -r scripts/requirements.txt && pip3 install --break-system-packages -e packages/ea3000-flash && chmod +x scripts/*.sh"
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ea3000-flash"
+version = "1.0.0"
+description = "SWD flash and image signing tools for Everactive EA3000 (EA3000M-915-DK)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Proprietary" }
+dependencies = [
+    "pyocd>=0.34.1",
+]
+
+[project.scripts]
+ea3000-sign = "ea3000_flash.sign:main"
+ea3000-flash = "ea3000_flash.flash:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ea3000_flash*"]
+
+[tool.setuptools.package-data]
+ea3000_flash = ["data/*"]

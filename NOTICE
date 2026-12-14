@@ -1,0 +1,12 @@
+EA3000 SDK
+============
+
+This product includes software developed by Everactive, Inc.
+
+Commodity components:
+  - BME280 driver adapted for EA3000M-915-DK (Bosch Sensortec device)
+  - ARM CMSIS / DSP (if linked) — see ARM license terms
+
+Proprietary protocol and silicon support are delivered only as precompiled
+static libraries and are not licensed for reverse engineering beyond ordinary
+interoperability.

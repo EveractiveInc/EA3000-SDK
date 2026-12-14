@@ -1,0 +1,70 @@
+{
+  "map": {
+    "M0_ALIAS": {
+      "_address": 1073750048,
+      "_size": 32,
+      "_block": "M0_CFG",
+      "m0_alias": {
+        "range": [
+          1,
+          0
+        ]
+      }
+    },
+    "MEM_EN_PWR_31_0": {
+      "_address": 1073758248,
+      "_size": 32,
+      "_block": "PWR_STATE_CFG",
+      "mem_en_pwr_31_0": {
+        "range": [
+          31,
+          0
+        ]
+      }
+    },
+    "MEM_EN_PWR_63_32": {
+      "_address": 1073758252,
+      "_size": 32,
+      "_block": "PWR_STATE_CFG",
+      "mem_en_pwr_63_32": {
+        "range": [
+          31,
+          0
+        ]
+      }
+    },
+    "MEM_EN_RTN_31_0": {
+      "_address": 1073770600,
+      "_size": 32,
+      "_block": "MEM_CFG",
+      "mem_en_rtn_31_0": {
+        "range": [
+          31,
+          0
+        ]
+      }
+    },
+    "MEM_EN_RTN_63_32": {
+      "_address": 1073770604,
+      "_size": 32,
+      "_block": "MEM_CFG",
+      "mem_en_rtn_63_32": {
+        "range": [
+          31,
+          0
+        ]
+      }
+    },
+    "M0_RST": {
+      "_address": 1073750044,
+      "_size": 32,
+      "_block": "M0_CFG",
+      "m0_global_rst_en": {
+        "range": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
